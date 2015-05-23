@@ -1,6 +1,12 @@
-Welcome to the cuidando2 wiki!
+# Cuidando do Meu Bairro 2.0
 
-Tópicos para discussão durante a revisão final do planejamento e construção do Cuidando2:
+Este projeto se trata de uma reescrita do [Cuidando do Meu Bairro](http://cuidando.org.br), que busca mapear a execução do orçamento municipal de São Paulo, não só em regiões, mas também colocando um ponto no mapa para cada despesa.
 
-* [texto alinhando com mapa](Texto-alinhando-com-mapa).
-* ...
+Como os [dados que pegamos da prefeitura](http://sempla.prefeitura.sp.gov.br/orcamento) não tem as latitudes e longitudes de cada despesa (no máximo algumas tem a região a que se destinam), tentamos mapeá-las procurando automaticamente por endereços nos textos das descrições dessas despesas.
+Para isso usamos *expressões regulares*.
+Uma vez extraídos esses endereços usamos serviços como [Open Street Maps](http://www.openstreetmap.org) ou Google Maps para obter suas latitudes e longitudes e então, finalmente, colocá-los em um mapa.
+Porém, esse processo não é perfeito, e muitas despesas não são mapeadas, ou acabam exibidas no local errado...
+
+## Índice
+
+* [Planejamento](Planejamento)
