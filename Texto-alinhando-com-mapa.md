@@ -1,4 +1,4 @@
-Existem duas formas de incluir informação textual mais longa no mapa,
+Quando pensamos em telas sem rolagem (foco no mapa), existem duas formas de incluir informação textual mais longa no mapa,
 * **box-texto grudada ao mapa**: tradicional do Cuidando, janela dentro do mapa em resposta ao clique no ponto, uma "popup grudada ao mapa".
 * **box-texto desgrudada** (frame): texto alinhado com o mapa, mas que não anda como ele, lembrando o *frame* clássico de HTML4. Usada tipicamente no http://neatline.org/  ... O recurso permite que a navegação no texto dispare navegação no mapa, e vice-versa. O Cuidando2 já apresenta a box de feedback (post de comentário) com esse comportamento.
 
