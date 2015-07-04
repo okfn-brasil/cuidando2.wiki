@@ -26,3 +26,6 @@ CREATE VIEW gastos_pmsp_formated AS  -- apenas exemplo!
 Essa proposta ainda precisa ser confirmada depois de uma avaliação com carga completa dos dados. 
 É importante preservar os tipos de dados no JSON (ex. *string* ou *number*) e também criar uma *VIEW SQL* para "helper" de formatação de dados, como exemplificado com datas.
 
+-----
+
+Um levantamente similar e mais completo foi realizado em [okfn-brasil/gastos_abertos_dados](http://nbviewer.ipython.org/github/okfn-brasil/gastos_abertos_dados/blob/master/notebooks/Comparando%20dados%20de%20planejamento.ipynb)
