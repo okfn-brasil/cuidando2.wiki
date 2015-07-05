@@ -35,6 +35,16 @@ CREATE TABLE gastos_pmsp ( -- tabela definitiva, otimizada e relacionada
   info   text[], -- demais campos, variam de ano para ano 
   UNIQUE (cd_anoexecucao, cd_despesa, cd_exercicio, cd_orgao, cd_unidade, cd_auxiliar)
 );
+
+-- --
+-- função para caso de desejar popular gastos_pmsp sem redundância
+CREATE FUNCTION array_splicebyindex(anyarray,integer[]) RETURNS anyarray AS
+$BODY$
+  WITH t AS (
+     SELECT unnest($1) AS x, generate_subscripts($1, 1) AS i
+  )  SELECT array_agg(x) FROM t WHERE not( i=ANY($2));
+$BODY$ LANGUAGE 'sql' IMMUTABLE;
+-- ex. SELECT  array_splicebyindex(array['a','b','c','d'], array[1,2] ) -- retorna c,d
 ```
 
 ## usando JSON
