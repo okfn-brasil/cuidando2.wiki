@@ -8,7 +8,7 @@ Tópicos para discussão durante a revisão final do planejamento e construção
   * [tabelas de dados-fonte](dados do governo). 
 
 -----
-# Metas de tarefas pendentes e tarefas vinculadas
+# Tarefas vinculadas e metas nas tarefas pendentes 
 Ver [*milestones*](https://github.com/okfn-brasil/cuidando2/milestones), [módulo Viralata](https://github.com/okfn-brasil/viralata#protocol), e módulos no Gastos Abertos.
 
 #Tarefas complementares
@@ -23,4 +23,3 @@ Blocos de tarefas realizadas por RH complementar, em ordem mais provável de exe
 4. Manutenção do módulo eSIC: precisaria entender de Python e Selenium.
 
 5. Teste: testar tudo (o que não requer muito conhecimento) e fazer casos de teste automáticos (aí precisa entender um pouco de Python ou JavaScript). [ver também Encerramento](https://github.com/okfn-brasil/cuidando2/milestones/Encerramento).
-
