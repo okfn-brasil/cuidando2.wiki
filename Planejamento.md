@@ -9,15 +9,17 @@ Tópicos para discussão durante a revisão final do planejamento e construção
 
 -----
 
-#Blocos de tarefas realizadas por RH complementar
+#Tarefas complementares
+Blocos de tarefas realizadas por RH complementar, em ordem mais provável de execução:
 
-* Teste: testar tudo (o que não requer muito conhecimento) e fazer casos de teste automáticos (aí precisa entender um pouco de Python ou JavaScript).
+1. Documentação: ajudar e escrever a documentação do projeto e das APIs.
 
-* Documentação: ajudar e escrever a documentação do projeto e das APIs.
+2. Lapidar a interface do site: precisaria saber de JavaScript e CSS. [issues candidatas](https://github.com/okfn-brasil/cuidando2/labels/cuidando2).
 
-* Lapidar a interface do site: precisaria saber de JavaScript e CSS.
+3. Auditar a parte de segurança: alguém que entenda de segurança, Python e JavaScript para auditar toda a parte de login.
 
-* Auditar a parte de segurança: alguém que entenda de segurança, Python e JavaScript para auditar toda a parte de login.
+4. Manutenção do módulo eSIC: precisaria entender de Python e Selenium.
 
-* Manutenção do módulo eSIC: precisaria entender de Python e Selenium.
+5. Teste: testar tudo (o que não requer muito conhecimento) e fazer casos de teste automáticos (aí precisa entender um pouco de Python ou JavaScript).
+
 
